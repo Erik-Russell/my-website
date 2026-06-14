@@ -109,7 +109,7 @@ body {
     gap: 1rem;
 }
 
-.nav-list>li {
+.nav-list>a {
     padding: 8px;
     border-radius: 16px;
 }
@@ -117,11 +117,9 @@ body {
 .nav-list a {
     color: var(--neutral-color);
     text-decoration: none;
-    /* padding: 0.5rem; */
-    border-radius: 1rem;
 }
 
-.nav-list li:hover {
+.nav-list a:hover {
     background-color: var(--light-green);
 }
 
@@ -168,10 +166,31 @@ body {
 }
 
 .cards {
-    grid-template-columns: repeat(3, 1fr);
+    /* grid-template-columns: repeat(3, 1fr); */
+    grid-template-areas: 
+        'intro intro intro'
+        'cry mac stm';
+}
+
+#introduction {
+    grid-area: intro;
+    font-size: 1.1em;
+    font-style: italic;
+}
+
+#cryptography {
+    grid-area: cry;
+}
+
+#machining{
+    grid-area: mac;
+}
+#steam {
+    grid-area: stm;
 }
 
 .card {
+    grid-area: card;
     grid-template-rows: 2rem 1fr 2fr;
     align-items: center;
     justify-items: center;
@@ -230,9 +249,9 @@ body {
 @media screen and (max-width:820px) {
     .cards {
         grid-template:
-            "card" auto
-            "card" auto
-            "card" auto;
+            "card" 1fr
+            "card" 1fr
+            "card" 1fr;
     }
 
     .card>p {
@@ -360,9 +379,13 @@ Business Logos
 .logo-card {
     display: grid;
     place-items: center;
-    grid-template-rows: 1fr 1fr;
+    /* padding: 10px; */
+    /* grid-template-rows: 100px 50px; */
     border: solid;
     border-radius: 1rem;
+    text-decoration: none;
+    color: var(--dark-red);
+    max-height: 100px;
 }
 
 img.logo {

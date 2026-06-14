@@ -18,7 +18,8 @@
 }
 
 .content-links>a,
-.external-links>a {
+.external-links>a,
+#steam-table-link>a {
     text-decoration: none;
     color: var(--dark-green);
     font-weight: bold;
@@ -69,7 +70,12 @@
     text-decoration: none;
 }
 
-#steam-table-link a:hover {
+/* #steam-table-link a:hover {
     background-color: var(--dark-neutral);
     border-radius: 16px;
+} */
+
+.interest-img {
+    width: 30em;
+    padding-top: 1em;
 }

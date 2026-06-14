@@ -18,3 +18,17 @@ A simple website designed for presenting concepts in CIS 155 Web Development
     - added banner to top of interest pages
 - The buttons on the Home page look clickable - users might go there instead of the menu because they are so attractive
     - added popovers
+
+## Final critiques
+- Navigation bar doesn't need to be called "Navigation"
+    - DONE
+- Navigation buttons should be clickable over the whole area not just the word
+    - DONE
+- Navigation link for steam table should be the same or clearly different
+    - DONE
+- About Me page missing copyright & footer
+    - DONE
+- Need a proper image(s)
+    - DONE
+- More context to tie site together
+    - DONE
