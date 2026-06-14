@@ -73,7 +73,6 @@ body {
 
 .header div {
     display: flex;
-    /* grid-template-columns: repeat(3, 1fr); */
 }
 
 .header>h1 {
@@ -132,9 +131,6 @@ body {
 /* nav bar narrow screen collapsed */
 @media screen and (max-width:600px) {
 
-    /* .container {
-        grid-template-columns: 1fr 10fr;
-    } */
     .nav-brand.active,
     #nav-list.active {
         display: flex;
@@ -166,7 +162,6 @@ body {
 }
 
 .cards {
-    /* grid-template-columns: repeat(3, 1fr); */
     grid-template-areas: 
         'intro intro intro'
         'cry mac stm';
@@ -342,7 +337,6 @@ footer:not(:has(#credits)) {
 #about-page {
     background: url(../images/combined-background.png);
     background-size: 100vw;
-    /* 101 due to image overlap issue */
 }
 
 /* to see the background image */
@@ -379,8 +373,6 @@ Business Logos
 .logo-card {
     display: grid;
     place-items: center;
-    /* padding: 10px; */
-    /* grid-template-rows: 100px 50px; */
     border: solid;
     border-radius: 1rem;
     text-decoration: none;
